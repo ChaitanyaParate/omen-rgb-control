@@ -33,7 +33,21 @@ Completely independent of `omen-fan-control` — it only reads/writes keyboard L
   ls /sys/class/leds/ | grep kbd_zoned_backlight
   ```
 - **Not required for RGB**: You do **not** need the full `omen-fan-control` fan service (`omen-fan-control.service`), its Python CLI, or `acpi-call` — OMEN RGB Control talks directly to `/sys/class/leds/` and runs completely independently alongside `omen-fan-control` without interfering with it.
-- **GUI Runtime**: Python 3.10+, PyGObject (`gi`), GTK 4, Libadwaita, and PyCairo (pre-installed on Ubuntu 24.04 desktop).
+- **GUI Runtime**: Python 3.10+, PyGObject (`gi`), GTK 4, Libadwaita, PyCairo, and `python3-gi-cairo` (installed automatically by `./install.sh`).
+
+## Installation
+
+Run the installer script to install `python3-gi-cairo`, configure the udev rule for passwordless RGB access, and register the desktop launcher:
+
+```bash
+./install.sh
+```
+
+To remove the desktop launcher and udev rule:
+
+```bash
+./uninstall.sh
+```
 
 ## Running
 
@@ -51,18 +65,6 @@ python3 main.py
 - `python3 main.py --stop-daemon` — Stop any running background effect daemon
 
 > Note: When closing the GUI while an animated effect (e.g., `Rainbow Wave`) is active, a lightweight background `--daemon` process automatically keeps the animation running and hands control back cleanly when you reopen `main.py`.
-
-## Installation (Optional Desktop Menu + udev Rule)
-
-```bash
-./install.sh
-```
-
-To remove the desktop launcher and udev rule:
-
-```bash
-./uninstall.sh
-```
 
 ## Tests
 
