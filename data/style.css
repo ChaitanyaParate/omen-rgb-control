@@ -1,0 +1,163 @@
+/* OMEN RGB Control - Sleek Dark Gaming Theme for GTK4 + Libadwaita */
+
+window.omen-window {
+    background-color: #0D1017;
+    color: #E6EDF6;
+}
+
+headerbar.omen-header {
+    background-color: #111622;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+.omen-title-badge {
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.omen-card {
+    background-color: #151A24;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 14px;
+    padding: 16px;
+}
+
+.section-title {
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.6px;
+    color: #94A3B8;
+}
+
+.zone-pill,
+.mode-pill {
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-weight: 600;
+    font-size: 12.5px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: #CBD5E1;
+    transition: all 140ms ease;
+}
+
+.zone-pill:hover,
+.mode-pill:hover {
+    background-color: rgba(255, 255, 255, 0.10);
+    color: #FFFFFF;
+}
+
+.zone-pill:checked,
+.mode-pill:checked {
+    background-color: rgba(230, 0, 40, 0.24);
+    border-color: #E60028;
+    color: #FFFFFF;
+}
+
+.sub-pill {
+    border-radius: 7px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: #CBD5E1;
+}
+
+.sub-pill:checked {
+    background-color: rgba(230, 0, 40, 0.25);
+    border-color: #E60028;
+    color: #FFFFFF;
+}
+
+.swatch-button {
+    padding: 3px;
+    min-width: 28px;
+    min-height: 28px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.swatch-button:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.preset-btn {
+    border-radius: 10px;
+    padding: 9px 10px;
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    transition: all 140ms ease;
+}
+
+.preset-btn:hover {
+    background-color: rgba(255, 255, 255, 0.09);
+    border-color: rgba(230, 0, 40, 0.55);
+}
+
+.preset-name {
+    font-weight: 600;
+    font-size: 12.5px;
+    color: #E2E8F0;
+}
+
+.profile-row {
+    border-radius: 9px;
+    padding: 6px 10px;
+    background-color: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.profile-row:hover {
+    background-color: rgba(255, 255, 255, 0.075);
+}
+
+.channel-label {
+    font-weight: 700;
+    font-size: 12px;
+    color: #94A3B8;
+}
+
+scale.red-slider highlight {
+    background-color: #EF4444;
+}
+
+scale.green-slider highlight {
+    background-color: #22C55E;
+}
+
+scale.blue-slider highlight {
+    background-color: #3B82F6;
+}
+
+scale.value-slider highlight,
+scale.omen-accent-slider highlight {
+    background-color: #E60028;
+}
+
+.effect-controls-box {
+    background-color: rgba(0, 0, 0, 0.22);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 10px;
+    padding: 10px 12px;
+}
+
+.omen-primary-btn {
+    background-color: #E60028;
+    color: #FFFFFF;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.omen-primary-btn:hover {
+    background-color: #FF1744;
+}
+
+switch.omen-power-switch:checked {
+    background-color: #E60028;
+}
+

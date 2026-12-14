@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#151A24"/>
+      <stop offset="100%" stop-color="#090C12"/>
+    </linearGradient>
+    <linearGradient id="rgbBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF0022"/>
+      <stop offset="35%" stop-color="#FF6D00"/>
+      <stop offset="68%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="zoneLeft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF0033"/>
+      <stop offset="100%" stop-color="#CC0018"/>
+    </linearGradient>
+    <linearGradient id="zoneWasd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE600"/>
+      <stop offset="100%" stop-color="#FF6D00"/>
+    </linearGradient>
+    <linearGradient id="zoneCenter" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D500F9"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="zoneRight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#2979FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="url(#bg)" stroke="url(#rgbBorder)" stroke-width="4"/>
+
+  <!-- OMEN Diamond split into 4 RGB zone quadrants -->
+  <polygon points="64,20 62,62 20,64" fill="url(#zoneLeft)"/>
+  <polygon points="64,20 108,64 66,62" fill="url(#zoneWasd)"/>
+  <polygon points="20,64 62,66 64,108" fill="url(#zoneCenter)"/>
+  <polygon points="66,66 108,64 64,108" fill="url(#zoneRight)"/>
+
+  <!-- Inner sharp dark diamond core -->
+  <polygon points="64,43 85,64 64,85 43,64" fill="#0D1017" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="2"/>
+  <polygon points="64,53 75,64 64,75 53,64" fill="#E60028"/>
+</svg>
+

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=OMEN RGB Control
+Comment=Control HP OMEN 4-zone RGB keyboard backlight
+Exec=@EXEC_PATH@
+Icon=omen-rgb-control
+Terminal=false
+Categories=Utility;Settings;HardwareSettings;
+Keywords=hp;omen;rgb;keyboard;backlight;led;
+StartupWMClass=com.omen.RgbControl
+
